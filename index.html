@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>지역 방언 사전</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>지역 방언 사전</h1>
+    <p class="subtitle"></p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input
+        id="search"
+        type="search"
+        placeholder="방언, 뜻으로 검색해 보세요"
+        aria-label="방언 검색"
+      />
+
+      <div id="region-filters" class="region-filters" role="group" aria-label="지역 필터"></div>
+    </section>
+
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+
+    <ul id="entry-list" class="entry-list"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Diactionary</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
